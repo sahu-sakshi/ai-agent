@@ -28,7 +28,7 @@ This repository includes a sample project, `calculator`, which the AI agent is d
 1.  **Clone the repository:**
 
     ```bash
-    git clone git@github.com:karprabha/ai-agent.git
+    git clone git@github.com:sahu-sakshi/ai-agent.git
     cd ai-agent
     ```
 
